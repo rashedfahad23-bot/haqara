@@ -1,0 +1,2 @@
+Country outlines: drawn for this game from Natural Earth (public domain, naturalearthdata.com)
+via the npm package world-atlas 2.0.2 (ISC License) and d3-geo (ISC License).

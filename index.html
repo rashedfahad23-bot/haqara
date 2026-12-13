@@ -68,6 +68,7 @@ input,select{color-scheme:light;width:100%;background:#fff;color:var(--ink);bord
 <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8.5h14.5L15 5"/><path d="M20 15.5H5.5L9 19"/></symbol>
 <symbol id="i-hint" viewBox="0 0 24 24"><path d="M9.5 18h5M10.5 21h3"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></symbol>
 <symbol id="i-gate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></symbol>
+<symbol id="i-pic" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16.5l-5-5-8.5 8"/></symbol>
 <symbol id="i-remote" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
 <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
 <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
@@ -184,12 +185,14 @@ body.rm .top{display:none}
 <li><b>كل فريق بدوره</b>يختار سؤال ويجاوب قبل لا يخلص الوقت. إذا غلط، الفرصة تروح للباقين.</li>
 <li><b>الحركات الحقيرة</b>قبل الفئات، كل فريق يختار 3 حركات حقيرة مختلفة من 12، يلعبها على غيره أو يحمي فيها نفسه.</li>
 <li><b>الفزعات</b>فيه 6 فزعات، وكل فريق يختار منها 3. كل فزعة تنلعب مرة وحدة وقت سؤالكم.</li>
+<li><b>أسئلة بالصور</b>فئات عليها علامة الصورة أسئلتها صور: شكل الدولة، والأعلام، وأمثال بالإيموجي، وسمّها بالكويتي.</li>
 <li><b>سؤال 600 صح = حركة حقيرة جديدة</b>وبالنهاية الفايز صاحب أعلى نقاط، واللي لعب حركات حقيرة أكثر ياخذ لقب «أحقر فريق».</li>
 </ol>
 <h3>الحركات الحقيرة</h3>
 <div class="groups" id="hqList"></div>
 <h3>الفزعات</h3>
 <div class="rl" id="adList"></div>
+<p class="credits">مصادر الصور: خرايط الدول من Natural Earth، والأعلام من flag-icons، والإيموجي من Twemoji (CC-BY 4.0).</p>
 </div></div>
 </section>
 
@@ -241,6 +244,8 @@ body.rm .top{display:none}
 .cc b{font-size:24px}
 .cc span{color:var(--soft);font-size:14px}
 .cc em{font-style:normal;font-weight:800;font-size:13px}
+.ptag{display:inline-flex;vertical-align:-3px;margin-inline-start:8px;color:#ffcf1f}.ptag .ic{width:22px;height:22px}.cc.on .ptag{color:inherit}
+.credits{margin-top:22px;font-size:13px;color:var(--soft)}
 .cc.on{background:var(--tc);color:var(--tk);box-shadow:none}
 .cc.on span{color:inherit;opacity:.8}
 .cc:disabled{cursor:default}.cc:not(.on):disabled{opacity:.45}
@@ -294,7 +299,7 @@ body.rm .top{display:none}
 .qval{background:#fff;color:var(--bg);border-radius:12px;padding:4px 14px 0;font-size:30px}
 .qwho{justify-self:start;background:var(--tc);color:var(--tk);border-radius:999px;padding:2px 16px;font-weight:800}
 .qmid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(14px,3vw,40px);align-items:center}
-.qmid.sh{grid-template-columns:minmax(0,1fr)}
+.qmid.shown{grid-template-columns:minmax(0,1fr)}
 .ring{position:relative;width:clamp(96px,15vw,170px);aspect-ratio:1}
 .ring svg{width:100%;height:100%;transform:rotate(-90deg)}
 .ring circle{fill:none;stroke-width:10}
@@ -305,6 +310,19 @@ body.rm .top{display:none}
 .ring.pz{opacity:.5}
 @keyframes beat{50%{transform:scale(1.07)}}
 .qtext{font-size:clamp(24px,3.4vw,44px);font-weight:800;line-height:1.3}
+.qtx{display:grid;gap:clamp(10px,1.6vw,18px);justify-items:center;text-align:center;min-width:0}
+.qtx .qtext{font-size:clamp(20px,2.6vw,34px)}
+.qimg{display:grid;place-items:center;width:100%;max-width:100%}
+.qimg img{display:block;width:min(100%,560px);height:auto;aspect-ratio:4/3;max-height:46vh;object-fit:contain}
+.qimg.k-flag img{width:min(100%,460px);background:#fff;padding:clamp(4px,.6vw,8px);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.qimg.k-shape img{filter:drop-shadow(0 6px 0 rgba(0,0,0,.28))}
+.qemo{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.3em .7em;font-size:clamp(54px,8.5vw,118px);line-height:1;padding:.08em 0}
+.qemo .eg{display:inline-flex;align-items:center;gap:.08em}
+.qemo img.em{display:block;width:1em;height:1em}
+.qemo .et{font-size:.62em;font-weight:800}
+.qemo.one{font-size:clamp(96px,14vw,190px)}
+.qmid.shown .qimg img{max-height:34vh}
+.qmid.shown .qemo{font-size:clamp(48px,6.5vw,96px)}
 .effs{display:flex;flex-wrap:wrap;gap:6px}
 .eff{display:inline-flex;align-items:center;gap:6px;background:var(--ink);border-radius:999px;padding:4px 14px 4px 10px;font-size:14px;font-weight:700}
 .eff .ic{width:18px;height:18px;color:var(--pink)}
@@ -354,6 +372,9 @@ body.rm .top{display:none}
 .rq{border:3px solid var(--tc)}
 .rqh{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:800;color:var(--soft)}
 .rqt{font-size:20px;font-weight:800;line-height:1.4}
+.rq .qimg img{width:min(100%,300px);max-height:200px}
+.rq .qimg.k-flag img{width:min(100%,260px);padding:4px;border-radius:10px}
+.rq .qemo,.rq .qemo.one{font-size:46px;justify-content:flex-start}
 .rans{background:#fff;color:var(--ink);border-radius:14px;padding:10px 14px}
 .rans small{display:block;color:var(--bg);font-weight:800;font-size:13px}
 .rans b{font-size:24px;line-height:1.3}
@@ -470,9 +491,30 @@ const BC=params.has('bc');
 
 let CATS=[],CAT={},ALIAS={};
 const hsh=s=>{let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)}return (h>>>0).toString(36)};
+/* a question can carry a picture: {img:'img/flags/kw.svg',k:'flag'} or emoji: {emo:'🐒 👁️'} (spaces split the words) */
+const MEDIA_RE=/^[\w\-\/.]+\.(svg|png|jpe?g|webp|gif)$/i;
+function mediaOf(q){
+ const m=[q[3],q[4]].find(v=>v&&typeof v==='object'&&!Array.isArray(v));if(!m)return null;const o={};
+ if(typeof m.img==='string'&&MEDIA_RE.test(m.img)&&!m.img.includes('..'))o.img=m.img;else if(typeof m.emo==='string'&&m.emo.trim())o.emo=m.emo.trim().slice(0,160);else return null;
+ if(typeof m.k==='string'&&/^[a-z]{1,10}$/.test(m.k))o.k=m.k;return o;
+}
+const SEG=typeof Intl!=='undefined'&&Intl.Segmenter?new Intl.Segmenter():null;
+function graphemes(s){
+ if(SEG)return Array.from(SEG.segment(s),x=>x.segment);
+ const out=[];let cur='',j=false;
+ for(const ch of s){const c=ch.codePointAt(0);if(cur&&(j||c===0x200D||c===0xFE0F||c===0x20E3||(c>=0x1F3FB&&c<=0x1F3FF)||(c>=0xE0020&&c<=0xE007F))){cur+=ch;j=c===0x200D;continue}if(cur)out.push(cur);cur=ch;j=false}
+ if(cur)out.push(cur);return out;
+}
+let EMO_RE;try{EMO_RE=new RegExp('\\p{Extended_Pictographic}|\\p{Regional_Indicator}|\\u20E3','u')}catch(e){EMO_RE=/[\u2190-\u2BFF\u3030\u303D\u3297\u3299\u20E3]|[\uD83C-\uD83E][\uDC00-\uDFFF]/}
+const tweF=g=>[...(g.includes('\u200D')?g:g.replace(/\uFE0F/g,''))].map(c=>c.codePointAt(0).toString(16)).join('-');
+const emoHTML=s=>s.split(/\s+/).filter(Boolean).map(w=>`<span class="eg">${graphemes(w).map(g=>EMO_RE.test(g)?`<img class="em" src="img/emoji/${tweF(g)}.svg" alt="${esc(g)}" draggable="false" onerror="this.replaceWith(this.alt)">`:`<span class="et">${esc(g)}</span>`).join('')}</span>`).join('');
+const mediaHTML=m=>!m?'':m.img?`<div class="qimg${m.k?' k-'+m.k:''}"><img src="${esc(m.img)}" alt="" draggable="false"></div>`:`<div class="qemo${mediaURLs(m).length===1?' one':''}" dir="rtl">${emoHTML(m.emo)}</div>`;
+const mediaURLs=m=>!m?[]:m.img?[m.img]:m.emo.split(/\s+/).flatMap(graphemes).filter(g=>EMO_RE.test(g)).map(g=>`img/emoji/${tweF(g)}.svg`);
+const PRE=new Set();
+function preload(){if(!S.board)return;Object.keys(S.board).forEach(c=>{const C=CAT[c];if(C)(S.board[c]||[]).forEach(i=>{const x=C.qs[i];if(x)mediaURLs(x.m).forEach(u=>{if(PRE.has(u))return;PRE.add(u);const im=new Image();im.src=u})})})}
 function setBank(arr){
  ALIAS={};
- CATS=(Array.isArray(arr)?arr:[]).filter(c=>c&&c.id&&Array.isArray(c.qs)).map(c=>({id:String(c.id),n:String(c.n||c.id),s:String(c.s||''),qs:c.qs.filter(q=>Array.isArray(q)&&[200,400,600].includes(+q[0])&&q[1]&&q[2]).map(q=>{const x=[+q[0],String(q[1]),String(q[2])];x.h=hsh(String(c.id)+'|'+x[1]);if(typeof q[3]==='string'&&q[3])ALIAS[hsh(String(c.id)+'|'+q[3])]=x.h;return x})}));
+ CATS=(Array.isArray(arr)?arr:[]).filter(c=>c&&c.id&&Array.isArray(c.qs)).map(c=>({id:String(c.id),n:String(c.n||c.id),s:String(c.s||''),t:c.t==='img'?'img':'',qs:c.qs.filter(q=>Array.isArray(q)&&[200,400,600].includes(+q[0])&&q[1]&&q[2]).map(q=>{const x=[+q[0],String(q[1]),String(q[2])];x.m=mediaOf(q);x.h=hsh(String(c.id)+'|'+x[1]+(x.m?'|'+(x.m.img||x.m.emo):''));if(typeof q[3]==='string'&&q[3])ALIAS[hsh(String(c.id)+'|'+q[3])]=x.h;return x})}));
  CAT=Object.fromEntries(CATS.map(c=>[c.id,c]));
 }
 const loadBank=()=>fetch('questions.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('http');return r.json()}).then(setBank);
@@ -936,7 +978,7 @@ function qView(){
  if(rm)ctl=`<p class="rmnote">${ico('remote')}الحكم يدير السؤال من الجوال</p>`;
  else if(sh)ctl=`<p class="ask">منو جاوب صح؟</p><div class="who3">${S.teams.map((T,i)=>`<button class="big bt t${i}" data-act="win" data-w="${i}">${esc(T.name)}<small>+${gain(q,i)}</small></button>`).join('')}<button class="big ghost" data-act="win" data-w="-1">محد<small>${q.e.trap!=null?'−'+q.v+' على '+esc(nm(q.e.trap)):'بدون نقاط'}</small></button></div>`;
  else ctl=`<div class="qctl"><button class="big" data-act="reveal">اكشف الجواب</button>${q.stage==='main'?`<button class="big ghost" data-act="chance">${esc(wrongLab(q))}</button>`:''}<button class="big ghost" data-act="pause">${q.paused?'كمّل الوقت':'وقّف الوقت'}</button>${q.stage==='main'?'<button class="lnk" data-act="cancelq">رجوع للوحة</button>':''}</div>`;
- return `<div class="qv ${ch?'tx':'t'+q.ans}"><div class="qhead"><span class="qcat">${esc(c.n)}</span><span class="qval disp">${q.v}</span></div>${who}<div class="qmid${sh?' sh':''}">${ring}<p class="qtext">${esc(x[1])}</p></div>${(q.e.hint||[]).length&&!sh?`<div class="hint2">${ico('hint')}${esc(hintOf(x[2]))}</div>`:''}${ef?`<div class="effs">${ef}</div>`:''}${sh?`<div class="ans"><small>الجواب</small><b>${esc(x[2])}</b></div>`:''}${ctl}</div>`;
+ return `<div class="qv ${ch?'tx':'t'+q.ans}"><div class="qhead"><span class="qcat">${esc(c.n)}</span><span class="qval disp">${q.v}</span></div>${who}<div class="qmid${sh?' shown':''}">${ring}${x.m?`<div class="qtx"><p class="qtext">${esc(x[1])}</p>${mediaHTML(x.m)}</div>`:`<p class="qtext">${esc(x[1])}</p>`}</div>${(q.e.hint||[]).length&&!sh?`<div class="hint2">${ico('hint')}${esc(hintOf(x[2]))}</div>`:''}${ef?`<div class="effs">${ef}</div>`:''}${sh?`<div class="ans"><small>الجواب</small><b>${esc(x[2])}</b></div>`:''}${ctl}</div>`;
 }
 function drawTime(){
  const q=S.q,r=$('#ring');if(!q||!r)return;
@@ -961,7 +1003,7 @@ function renderDraft(){
  const tot=S.n*S.per,n=S.cats.length,done=n>=tot,dr=n%S.n,okN=okCats().length,avail=okCats().filter(id=>!S.cats.includes(id)).length,short=!done&&avail<tot-n;
  $('#dTitle').innerHTML=done?'الفئات جاهزة':`دور <span class="pill t${dr}">${esc(nm(dr))}</span> يختار فئة`;
  $('#dSub').textContent=done?'اضغطوا «يلا نبدأ» وتبدأ اللعبة':short?(okN?`ما يكفي: فيه ${catTxt(okN)} بس فيها أسئلة جديدة، وتحتاجون ${tot}. قللوا الفرق أو الفئات من الإعدادات، أو صفّروا السجل من «بنك الأسئلة».`:'كل الفئات خلصت أسئلتها الجديدة. تقدرون تصفّرون السجل من «بنك الأسئلة».'):`الاختيار ${Math.floor(n/S.n)+1} من ${S.per} لكل فريق · ${n} من ${tot}`;
- $('#catGrid').innerHTML=CATS.map(c=>{const i=S.cats.indexOf(c.id),by=i<0?-1:i%S.n,g=gamesLeft(c.id),ex=by<0&&g<1;return `<button class="cc${by>=0?' on t'+by:''}" data-act="pick" data-c="${esc(c.id)}"${by>=0||done||ex?' disabled':''}><b class="disp">${esc(c.n)}</b><span>${esc(c.s)}</span><em>${by>=0?esc(nm(by)):lvlTxt(c.id)}</em></button>`}).join('');
+ $('#catGrid').innerHTML=CATS.map(c=>{const i=S.cats.indexOf(c.id),by=i<0?-1:i%S.n,g=gamesLeft(c.id),ex=by<0&&g<1;return `<button class="cc${by>=0?' on t'+by:''}" data-act="pick" data-c="${esc(c.id)}"${by>=0||done||ex?' disabled':''}><b class="disp">${esc(c.n)}${c.t?`<i class="ptag" title="أسئلتها بالصور">${ico('pic')}</i>`:''}</b><span>${esc(c.s)}</span><em>${by>=0?esc(nm(by)):lvlTxt(c.id)}</em></button>`}).join('');
  $('#dGo').disabled=!done;$('#dUndo').disabled=!n;$('#dRand').disabled=done;
 }
 function rankOf(){return S.teams.map((_,i)=>i).sort((a,b)=>S.teams[b].score-S.teams[a].score)}
@@ -997,7 +1039,7 @@ function render(){
  renderTop();
  if(S.screen==='draft')renderDraft();
  if(S.screen==='load')renderLoad();
- if(g){renderTeams();$('#center').innerHTML=S.screen==='q'?qView():boardView();fitBoard()}
+ if(g){renderTeams();preload();$('#center').innerHTML=S.screen==='q'?qView():boardView();fitBoard()}
  if(S.screen==='q'){drawTime();startTick()}else stopTick();
  if(S.screen==='end')renderEnd();
  renderSheet();syncReact();save();bcast();bankSum();
@@ -1249,12 +1291,12 @@ function rMain(){
   return `<div class="rc2"><h3>${done?'الفئات جاهزة':`دور <span class="pill t${dr}">${esc(nm(dr))}</span> يختار`}</h3><p class="rlog">${n} من ${tot}</p><div class="rcats">${CATS.map(c=>{const i=S.cats.indexOf(c.id),by=i<0?-1:i%S.n;const ex=by<0&&!catOK(c.id);return `<button class="${by>=0?'on t'+by:''}" data-r="pick" data-c="${esc(c.id)}"${by>=0||done||ex?' disabled':''}>${esc(c.n)}${ex?' · خلصت':''}</button>`}).join('')}</div><div class="btns"><button class="big gold" data-r="dgo"${done?'':' disabled'}>يلا نبدأ</button><button class="big ghost" data-r="drand"${done?' disabled':''}>كمّلوها عشوائي</button><button class="big ghost" data-r="dundo"${n?'':' disabled'}>رجوع خطوة</button></div></div>`;
  }
  if(sc==='board'){
-  const T=S.teams[S.turn],f=T.force&&has600();
+  preload();const T=S.teams[S.turn],f=T.force&&has600();
   return `<div class="rc2"><h3>دور <span class="pill t${S.turn}">${esc(T.name)}</span></h3>${f?'<p class="rlog">عليهم «دزّة»: سؤال 600 بس</p>':''}<div class="rboard">${S.cats.map(c=>`<div class="rcat"><b>${esc(CAT[c].n)}</b><div class="rtiles">${VAL.map((v,s)=>{const k=c+'-'+s,u=S.used[k];if(u)return `<button class="${u.w<0?'un':'u t'+u.w}" disabled>${v}</button>`;return `<button class="${f&&v!==600?'dim':''}" data-r="tile" data-k="${k}">${v}</button>`}).join('')}</div></div>`).join('')}</div></div>`;
  }
  if(sc==='q'&&S.q){
   const q=S.q,x=qOf(q.c,q.slot),sh=q.stage==='shown',ch=q.stage==='chance',ef=effs(q);
-  return `<div class="rc2 rq ${ch?'tx':'t'+q.ans}"><div class="rqh"><span>${esc(CAT[q.c].n)}</span><span class="qval disp">${q.v}</span></div><p><span class="pill">${sh?'الجواب ظاهر بالشاشة':ch?esc(chanceLab(q)):'يجاوب: '+esc(nm(q.ans))}</span></p><p class="rqt">${esc(x[1])}</p><div class="rans"><small>الجواب (لك بس)</small><b>${esc(x[2])}</b></div>${sh?'':`<div class="rtime"><span class="disp" id="rT">${Math.ceil(Math.max(0,q.left))}</span><button class="big ghost" data-r="pause">${q.paused?'كمّل الوقت':'وقّف الوقت'}</button></div>`}${ef?`<div class="effs">${ef}</div>`:''}<p class="ask">منو جاوب صح؟</p><div class="rwin">${S.teams.map((T,i)=>`<button class="big bt t${i}" data-r="win" data-w="${i}">${esc(T.name)}<small>+${gain(q,i)}</small></button>`).join('')}<button class="big ghost" data-r="win" data-w="-1">محد<small>${q.e.trap!=null?'−'+q.v+' على '+esc(nm(q.e.trap)):'بدون نقاط'}</small></button></div><div class="btns">${q.stage==='main'?`<button class="big ghost" data-r="chance">${esc(wrongLab(q))}</button>`:''}${sh?'':'<button class="big ghost" data-r="reveal">اعرض الجواب بالشاشة</button>'}<button class="big ghost" data-r="cancelq">رجوع للوحة</button></div></div>`;
+  return `<div class="rc2 rq ${ch?'tx':'t'+q.ans}"><div class="rqh"><span>${esc(CAT[q.c].n)}</span><span class="qval disp">${q.v}</span></div><p><span class="pill">${sh?'الجواب ظاهر بالشاشة':ch?esc(chanceLab(q)):'يجاوب: '+esc(nm(q.ans))}</span></p><p class="rqt">${esc(x[1])}</p>${mediaHTML(x.m)}<div class="rans"><small>الجواب (لك بس)</small><b>${esc(x[2])}</b></div>${sh?'':`<div class="rtime"><span class="disp" id="rT">${Math.ceil(Math.max(0,q.left))}</span><button class="big ghost" data-r="pause">${q.paused?'كمّل الوقت':'وقّف الوقت'}</button></div>`}${ef?`<div class="effs">${ef}</div>`:''}<p class="ask">منو جاوب صح؟</p><div class="rwin">${S.teams.map((T,i)=>`<button class="big bt t${i}" data-r="win" data-w="${i}">${esc(T.name)}<small>+${gain(q,i)}</small></button>`).join('')}<button class="big ghost" data-r="win" data-w="-1">محد<small>${q.e.trap!=null?'−'+q.v+' على '+esc(nm(q.e.trap)):'بدون نقاط'}</small></button></div><div class="btns">${q.stage==='main'?`<button class="big ghost" data-r="chance">${esc(wrongLab(q))}</button>`:''}${sh?'':'<button class="big ghost" data-r="reveal">اعرض الجواب بالشاشة</button>'}<button class="big ghost" data-r="cancelq">رجوع للوحة</button></div></div>`;
  }
  if(sc==='end'){
   const E=endInfo();

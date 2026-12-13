@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>حقارة</title>
-<meta name="claude:search" content="حقارة لعبة أسئلة جماعية من 2 إلى 6 فرق على شاشة وحدة: 28 فئة وأكثر من 1300 سؤال بقيم 200 و400 و600 ما تتكرر وتصعب من لعبة للعبة، مع مؤقت ونقاط وحكم يقدر يتحكم من جواله ويشوف الجواب لحاله. قبل الفئات كل فريق يختار 3 حقارات من 12 يخرّب فيها على غيره مثل سرقة السؤال والضريبة والتجميد أو يحمي فيها نفسه مثل الحصانة وتثبيت النقاط، و3 فزعات من 6 مثل الاتصال بصديق وتبديل السؤال وأول حرف. الشكل مسرح وردي داكن مع شخصية صفرا مشاكسة بقرون. تشبه سين جيم وجيوباردي ومسابقات الديوانية.">
+<meta name="claude:search" content="حقارة لعبة أسئلة جماعية من 2 إلى 6 فرق على شاشة وحدة: 28 فئة وأكثر من 1300 سؤال بقيم 200 و400 و600 ما تتكرر وتصعب من لعبة للعبة، مع مؤقت ونقاط وحكم يقدر يتحكم من جواله ويشوف الجواب لحاله. قبل الفئات كل فريق يختار 3 حركات حقيرة من 12 يخرّب فيها على غيره مثل سرقة السؤال والضريبة والتجميد أو يحمي فيها نفسه مثل الحصانة وتثبيت النقاط، و3 فزعات من 6 مثل الاتصال بصديق وتبديل السؤال وأول حرف. الشكل مسرح وردي داكن مع شخصية صفرا مشاكسة بقرون. تشبه سين جيم وجيوباردي ومسابقات الديوانية.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Lalezar&display=swap">
@@ -131,7 +131,7 @@ body.rm .top{display:none}
 </style>
 <section id="setup">
 <div class="hero">
-<svg class="art" viewBox="0 0 420 380" role="img" aria-label="شخصية حقارة المشاكسة على المسرح ومعها كروت الحقارات">
+<svg class="art" viewBox="0 0 420 380" role="img" aria-label="شخصية حقارة المشاكسة على المسرح ومعها كروت الحركات الحقيرة">
 <path d="M40 0h90l120 330H140z" fill="#fff" opacity=".07"/>
 <path d="M380 0h-90L170 330h110z" fill="#fff" opacity=".07"/>
 <ellipse cx="210" cy="340" rx="196" ry="36" fill="#5e0626"/>
@@ -154,7 +154,7 @@ body.rm .top{display:none}
 </svg>
 <div class="intro">
 <h1>حقارة</h1>
-<p class="lede">لعبة أسئلة بين الفرق. جاوبوا صح، واستخدموا حقاراتكم عشان تخرّبون على غيركم.</p>
+<p class="lede">لعبة أسئلة بين الفرق. جاوبوا صح، واستخدموا حركاتكم الحقيرة عشان تخرّبون على غيركم.</p>
 <form id="setupForm" autocomplete="off">
 <div class="row2">
 <label for="nt">عدد الفرق<select id="nt"><option value="2" selected>فريقين</option><option value="3">3 فرق</option><option value="4">4 فرق</option><option value="5">5 فرق</option><option value="6">6 فرق</option></select></label>
@@ -166,7 +166,7 @@ body.rm .top{display:none}
 <label for="tc">وقت الفرصة<select id="tc"><option value="15">15 ثانية</option><option value="20" selected>20 ثانية</option><option value="30">30 ثانية</option></select></label>
 </div>
 <div class="btns">
-<button type="submit" class="big gold">اختاروا الحقارات</button>
+<button type="submit" class="big gold">اختاروا حركاتكم الحقيرة</button>
 <button type="button" class="big" data-act="quick">بدء سريع بفئات عشوائية</button>
 </div>
 <button type="button" class="big ghost" id="resume" data-act="resume" hidden>كمّلوا اللعبة اللي فاتت</button>
@@ -182,11 +182,11 @@ body.rm .top{display:none}
 <li><b>شاشة وحدة وحكم</b>الحكم يقرا الأسئلة ويدير الوقت، من الشاشة نفسها أو من جواله ويشوف الجواب لحاله.</li>
 <li><b>من 2 إلى 6 فرق</b>كل فريق يختار فئاته، والعدد تحددونه. كل فئة فيها سؤالين من 200 و400 و600.</li>
 <li><b>كل فريق بدوره</b>يختار سؤال ويجاوب قبل لا يخلص الوقت. إذا غلط، الفرصة تروح للباقين.</li>
-<li><b>الحقارات</b>قبل الفئات، كل فريق يختار 3 حقارات مختلفة من 12، يلعبها على غيره أو يحمي فيها نفسه.</li>
+<li><b>الحركات الحقيرة</b>قبل الفئات، كل فريق يختار 3 حركات حقيرة مختلفة من 12، يلعبها على غيره أو يحمي فيها نفسه.</li>
 <li><b>الفزعات</b>فيه 6 فزعات، وكل فريق يختار منها 3. كل فزعة تنلعب مرة وحدة وقت سؤالكم.</li>
-<li><b>سؤال 600 صح = حقارة جديدة</b>وبالنهاية الفايز صاحب أعلى نقاط، واللي لعب حقارات أكثر ياخذ لقب «أحقر فريق».</li>
+<li><b>سؤال 600 صح = حركة حقيرة جديدة</b>وبالنهاية الفايز صاحب أعلى نقاط، واللي لعب حركات حقيرة أكثر ياخذ لقب «أحقر فريق».</li>
 </ol>
-<h3>الحقارات</h3>
+<h3>الحركات الحقيرة</h3>
 <div class="groups" id="hqList"></div>
 <h3>الفزعات</h3>
 <div class="rl" id="adList"></div>
@@ -217,7 +217,7 @@ body.rm .top{display:none}
 <section id="load" hidden><div class="ld" id="ldBox">
 <h2 id="lTitle"></h2>
 <p id="lSub"></p>
-<div class="lhd"><h3>الحقارات</h3><span id="lhN"></span></div>
+<div class="lhd"><h3>الحركات الحقيرة</h3><span id="lhN"></span></div>
 <div class="lgrid" id="lHaq"></div>
 <div class="lhd"><h3>الفزعات</h3><span id="laN"></span></div>
 <div class="lgrid" id="lAid"></div>
@@ -274,6 +274,9 @@ body.rm .top{display:none}
 .chip.ac .ic{color:#ffcf1f}
 .hint2{justify-self:center;display:flex;align-items:center;gap:8px;background:#ffcf1f;color:var(--ink);border-radius:999px;padding:4px 18px;font-weight:800;font-size:clamp(18px,2.2vw,26px)}
 .hint2 .ic{width:24px;height:24px}
+.fair{text-align:center;display:grid;gap:8px;justify-items:center}
+.fimp{width:120px;height:auto}
+.femo{font-size:56px;line-height:1}
 .board{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))}
 .cat{background:var(--bg2);border-radius:16px;padding:8px;display:grid;gap:6px;align-content:start}
 .cat h3{font-size:clamp(18px,1.8vw,24px);text-align:center;min-height:2.3em;display:grid;place-items:center;padding:4px}
@@ -484,10 +487,10 @@ const HAQ={
  tax:{n:'ضريبة',i:'coin',w:'b',pts:1,d:'تنخصم 200 نقطة من فريق تختارونه'},
  freeze:{n:'تجميد',i:'snow',w:'b',d:'فريق تختارونه يخسر دوره الجاي'},
  push:{n:'دزّة',i:'push',w:'b',d:'فريق تختارونه لازم ياخذ سؤال 600 بدوره الجاي'},
- snatch:{n:'لهف',i:'magnet',w:'b',d:'تلهفون فزعة من فريق تختارونه وتصير لكم'},
- shield:{n:'حصانة',i:'shield',w:'self',d:'ما تنلعب عليكم أي حقارة لين يخلص دوركم الجاي'},
- lock:{n:'تثبيت النقاط',i:'lock',w:'react',d:'إذا لعبوا عليكم حقارة تخصم من نقاطكم، تلغونها وتروح على اللي لعبها'},
- back:{n:'مردودة',i:'back',w:'react',d:'إذا لعبوا عليكم أي حقارة، تلغونها وينخصم 200 من اللي لعبها'}
+ snatch:{n:'سرقة فزعة',i:'magnet',w:'b',d:'تسرقون فزعة من فريق تختارونه وتصير لكم'},
+ shield:{n:'حصانة',i:'shield',w:'self',d:'ما تنلعب عليكم أي حركة حقيرة لين يخلص دوركم الجاي'},
+ lock:{n:'تثبيت النقاط',i:'lock',w:'react',d:'إذا لعبوا عليكم حركة تخصم من نقاطكم، تلغونها وتروح على اللي لعبها'},
+ back:{n:'مردودة',i:'back',w:'react',d:'إذا لعبوا عليكم أي حركة حقيرة، تلغونها وينخصم 200 من اللي لعبها'}
 };
 const GROUPS=[['q','هجوم وقت سؤال غيركم'],['b','هجوم بين الأسئلة'],['self','حماية'],['react','ردّة فعل']];
 const WHEN={q:'وقت سؤال غيركم',b:'بين الأسئلة',self:'أي وقت',react:'تنلعب لحالها'};
@@ -502,7 +505,7 @@ const AIDS={
 const TEAM_DEF=['الفريق الأزرق','الفريق الأصفر','الفريق السماوي','الفريق البرتقالي','الفريق الأخضر','الفريق البنفسجي'];
 const ico=i=>`<svg class="ic" aria-hidden="true"><use href="#i-${i}"/></svg>`;
 const mkTeam=name=>({name,score:0,hand:[],aids:{},ph:[],pa:[],played:0,skip:false,shield:false,force:false});
-const fresh=()=>({v:2,screen:'setup',n:2,per:3,time:60,chance:20,lt:0,quick:false,seq:0,turn:0,cats:[],board:{},used:{},q:null,pend:null,res:null,log:null,deck:[],teams:TEAM_DEF.slice(0,2).map(mkTeam)});
+const fresh=()=>({v:2,screen:'setup',n:2,per:3,time:60,chance:20,lt:0,quick:false,fair:0,seq:0,turn:0,cats:[],board:{},used:{},q:null,pend:null,res:null,log:null,deck:[],teams:TEAM_DEF.slice(0,2).map(mkTeam)});
 
 let S=fresh(),hist=[],saved=null,sheetT=-1,iv=0,last=0,lastTx=0,annT=0,resT=0,mKind=null,mClosable=true,lastScr='',sound=true;
 try{sound=localStorage.getItem(SKEY)!=='0'}catch(e){}
@@ -556,11 +559,15 @@ function initSnd(){
  if(sndReady)return;
  try{for(const k in SDEF){const [d,vs]=SDEF[k],u=wavURL(synth(d,vs));SND[k]=[0,1].map(()=>{const a=new Audio(u);a.preload='auto';return a})}sndReady=true}catch(e){}
 }
+/* recorded voice lines, played on the big screen */
+const VOICE={haq:'sounds/ahqar.mp3',fair:'sounds/fair.mp3'},VA={};
+function voiceInit(){if(VA.haq)return;for(const k in VOICE){try{const a=new Audio(VOICE[k]);a.preload='auto';VA[k]=a}catch(e){}}}
+function voice(k,delay=0){if(!sound||ROLE!=='screen')return;voiceInit();const a=VA[k];if(!a)return;setTimeout(()=>{try{a._u=false;a.muted=false;a.currentTime=0;const p=a.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}},delay)}
 function unlockSnd(){
  if(unlocked||ROLE!=='screen')return;
- initSnd();
+ initSnd();voiceInit();
  try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
- Object.values(SND).flat().forEach(a=>{
+ [...Object.values(SND).flat(),...Object.values(VA)].forEach(a=>{
   a._u=true;a.muted=true;
   try{const p=a.play();if(p&&p.then)p.then(()=>{if(a._u){a.pause();a.currentTime=0}a.muted=false;a._u=false;unlocked=true;$('#sndbar').hidden=true}).catch(()=>{a.muted=false;a._u=false});}catch(e){a.muted=false}
  });
@@ -602,8 +609,8 @@ function closeRes(){clearTimeout(resT);$('#res').hidden=true}
 function canPlay(t,k){
  const H=HAQ[k],q=S.q,T=S.teams[t];
  if(!H||!T)return 'غلط';
- if(S.pend)return 'فيه حقارة تنتظر رد';
- if(H.w==='react')return 'هذي تنلعب لحالها لما يلعبون عليكم حقارة';
+ if(S.pend)return 'فيه حركة حقيرة تنتظر رد';
+ if(H.w==='react')return 'هذي تنلعب لحالها لما يلعبون عليكم حركة حقيرة';
  if(H.w==='q'){
   if(!(S.screen==='q'&&q&&q.stage==='main'))return `«${H.n}» تنلعب وقت سؤال فريق ثاني`;
   if(q.ans===t)return 'ما تقدرون تلعبونها على سؤالكم';
@@ -629,7 +636,7 @@ function targets(t,k){return S.teams.map((_,i)=>i).filter(i=>i!==t&&(k!=='snatch
 function canAid(t,a){
  const q=S.q,T=S.teams[t];
  if(!T)return 'غلط';
- if(S.pend)return 'فيه حقارة تنتظر رد';
+ if(S.pend)return 'فيه حركة حقيرة تنتظر رد';
  if(S.screen!=='q'||!q||q.stage==='shown')return 'الفزعة تنلعب وقت سؤالكم';
  if(q.stage==='main'?q.ans!==t:q.ans===t)return 'الفزعة تنلعب وقت سؤالكم';
  if(!(a in T.aids))return 'ما عندكم هالفزعة';
@@ -662,7 +669,7 @@ function lToggle(kind,k){
  if(S.screen!=='load')return;const T=S.teams[S.lt];if(!T)return;
  const src=kind==='h'?HAQ:AIDS;if(!src[k])return;
  const key=kind==='h'?'ph':'pa',arr=(T[key]=T[key]||[]),i=arr.indexOf(k);
- if(i<0&&arr.length>=PICKN){toast(kind==='h'?'3 حقارات بس. شيلوا وحدة أول':'3 فزعات بس. شيلوا وحدة أول');return}
+ if(i<0&&arr.length>=PICKN){toast(kind==='h'?'3 حركات بس. شيلوا وحدة أول':'3 فزعات بس. شيلوا وحدة أول');return}
  snap();if(i>=0)arr.splice(i,1);else arr.push(k);render();snd('pick');
 }
 function lFill(T){T.ph=rndPick(Object.keys(HAQ),T.ph,PICKN);T.pa=rndPick(Object.keys(AIDS),T.pa,PICKN)}
@@ -671,7 +678,7 @@ function lAll(){if(S.screen!=='load')return;snap();S.teams.forEach(T=>{if(!lRead
 function lPrev(){if(S.screen!=='load'||!(S.lt>0))return;snap();S.lt--;render()}
 function lNext(){
  if(S.screen!=='load')return;const T=S.teams[S.lt];
- if(!lReady(T)){toast('اختاروا 3 حقارات و3 فزعات');return}
+ if(!lReady(T)){toast('اختاروا 3 حركات حقيرة و3 فزعات');return}
  snap();if(S.lt<nT()-1){S.lt++;render();snd('pick');return}
  lDone();
 }
@@ -765,6 +772,7 @@ function playCard(t,id,target){
  if(g==null){apply(t,k,null);return}
  const G=S.teams[g];
  if(G.shield){logEv(`${nm(t)} لعبوا «${H.n}» على ${nm(g)} بس عندهم حصانة`);render();announce({t:g,name:'حصانة!',icon:'shield',who:nm(g),msg:`«${H.n}» ما أثّرت عليهم`,s:'shield'});return}
+ voice('haq',200);
  const opts=[];
  if(G.hand.some(c=>c.t==='back'))opts.push('back');
  if(H.pts&&G.hand.some(c=>c.t==='lock'))opts.push('lock');
@@ -775,7 +783,7 @@ function react(c){
  const p=S.pend;if(!p)return;
  snap();S.pend=null;
  const {t,k,g}=p,G=S.teams[g],H=HAQ[k],rm=x=>{const i=G.hand.findIndex(h=>h.t===x);if(i>=0)G.hand.splice(i,1)};
- if(c==='back'&&p.opts.includes('back')){rm('back');G.played++;S.teams[t].score-=200;logEv(`${nm(g)} ردّوا «${H.n}» بالمردودة`);render();announce({t:g,name:'مردودة!',icon:'back',who:nm(g),msg:`«${H.n}» انلغت، وانخصم 200 من ${nm(t)}`,s:'back'});return}
+ if(c==='back'&&p.opts.includes('back')){rm('back');G.played++;S.teams[t].score-=200;logEv(`${nm(g)} ردّوا «${H.n}» بالمردودة`);render();announce({t:g,name:'مردودة!',icon:'back',who:nm(g),msg:`«${H.n}» انلغت، وانخصم 200 من ${nm(t)}`,s:'back'});voice('haq',500);return}
  if(c==='lock'&&p.opts.includes('lock')){rm('lock');G.played++;logEv(`${nm(g)} ثبّتوا نقاطهم ضد «${H.n}»`);render();announce({t:g,name:'تثبيت النقاط',icon:'lock',who:nm(g),msg:`نقاطهم ثابتة، و«${H.n}» راحت على ${nm(t)}`,s:'shield'});return}
  apply(t,k,g);
 }
@@ -789,11 +797,11 @@ function apply(t,k,g){
  else if(k==='tax'){G.score-=200;m=`انخصم 200 من ${nm(g)}`}
  else if(k==='freeze'){if(S.turn===g&&S.screen==='board'){const [j]=nextTurn(g);S.turn=j;m=`${nm(g)} خسروا دورهم، والدور الحين لـ ${nm(j)}`}else{G.skip=true;m=`${nm(g)} بيخسرون دورهم الجاي`}}
  else if(k==='push'){G.force=true;m=`${nm(g)} لازم ياخذون سؤال 600 بدورهم الجاي`}
- else if(k==='snatch'){const ks=Object.keys(AIDS).filter(a=>G.aids[a]>0),a=ks[Math.random()*ks.length|0];G.aids[a]--;S.teams[t].aids[a]=(S.teams[t].aids[a]||0)+1;m=`${nm(t)} لهفوا «${AIDS[a].n}» من ${nm(g)}`}
- else if(k==='shield'){S.teams[t].shield=true;m=`ما تنلعب على ${nm(t)} أي حقارة لين يخلص دورهم الجاي`}
+ else if(k==='snatch'){const ks=Object.keys(AIDS).filter(a=>G.aids[a]>0),a=ks[Math.random()*ks.length|0];G.aids[a]--;S.teams[t].aids[a]=(S.teams[t].aids[a]||0)+1;m=`${nm(t)} سرقوا «${AIDS[a].n}» من ${nm(g)}`}
+ else if(k==='shield'){S.teams[t].shield=true;m=`ما تنلعب على ${nm(t)} أي حركة حقيرة لين يخلص دورهم الجاي`}
  logEv(g!=null?`${nm(t)} لعبوا «${H.n}» على ${nm(g)}`:`${nm(t)} لعبوا «${H.n}»`);
  render();
- announce({t,name:H.n,icon:H.i,who:k==='shield'?`${nm(t)} تحصّنوا`:`${nm(t)} لعبوا حقارة`,msg:m,s:k==='shield'?'shield':'haq'});
+ announce({t,name:H.n,icon:H.i,who:k==='shield'?`${nm(t)} تحصّنوا`:`${nm(t)} لعبوا حركة حقيرة`,msg:m,s:k==='shield'?'shield':(g!=null?'none':'haq')});
 }
 function useAid(t,a){
  if(!AIDS[a])return;const why=canAid(t,a);if(why){toast(why);return}
@@ -832,10 +840,18 @@ function resolve(w){
  const [nx,sk]=nextTurn(S.turn);S.turn=nx;
  S.res={w,pts,ans,v:q.v,trap:q.e.trap!=null&&q.e.trap!==w?q.e.trap:null};
  S.q=null;const done=allUsed();S.screen=done?'end':'board';
+ let fair=null;if(!done&&!S.fair&&Object.keys(S.used).length*2>=S.cats.length*6){S.fair=1;const lz=S.teams.map((_,i)=>i).filter(i=>!S.teams[i].played);if(lz.length)fair=lz}
  logEv(w>=0?`${nm(w)} جاوبوا صح +${pts}`:'محد جاوب');
  render();showRes();snd(done?'win':(w>=0?'ok':'buzz'));
  if(sk.length)toast(`${sk.map(nm).join(' و')} مجمّدين، والدور لـ ${nm(nx)}`);
- if(gift&&!done)setTimeout(()=>announce({t:w,name:HAQ[gift.t].n,icon:HAQ[gift.t].i,who:`حقارة جديدة لـ ${nm(w)}`,msg:'جاوبتوا سؤال 600 صح، فطلعت لكم حقارة',s:'ok'}),3300);
+ if(fair)setTimeout(()=>fairPlay(fair),gift?7400:3700);
+ if(gift&&!done)setTimeout(()=>announce({t:w,name:HAQ[gift.t].n,icon:HAQ[gift.t].i,who:`حركة حقيرة جديدة لـ ${nm(w)}`,msg:'جاوبتوا سؤال 600 صح، فطلعت لكم حركة حقيرة',s:'ok'}),3300);
+}
+function fairPlay(lz,n=0){
+ if(ROLE!=='screen'||S.screen==='end'||S.screen==='setup')return;
+ if(S.screen!=='board'||!$('#ann').hidden||!$('#res').hidden||!$('#mdl').hidden){if(n<240)setTimeout(()=>fairPlay(lz,n+1),1000);return}
+ openModal(`<div class="fair"><svg class="fimp" viewBox="0 0 200 220" aria-hidden="true"><use href="#imp"/></svg><p class="femo">😂</p><h3 class="mt">شكلكم تحبون اللعب النظيف</h3><p>${lz.map(i=>`<span class="pill t${i}">${esc(nm(i))}</span>`).join(' ')}</p><p>خلص نص اللعبة وما لعبتوا ولا حركة حقيرة!</p><div class="mbtn"><button class="big gold" data-act="m-close">إحنا ناس محترمين 😇</button></div></div>`,true,false,'fair');
+ voice('fair',150);
 }
 function readForm(){const n=+$('#nt').value;return {n,per:+$('#per').value,time:+$('#tm').value,chance:+$('#tc').value,names:Array.from({length:n},(_,i)=>{const el=$('#nm'+i);return el?el.value:''})}}
 function newGame(cfg,quick){
@@ -873,7 +889,7 @@ function undo(){if(!hist.length)return;S=JSON.parse(hist.pop());if(S.q)S.q.pause
 /* ---------- screen render ---------- */
 function handHTML(t){
  const T=S.teams[t];
- return '<h4>الحقارات</h4>'+(T.hand.length?T.hand.map(c=>{const H=HAQ[c.t],why=canPlay(t,c.t);return `<button class="hq${why?' off':''}" data-act="card" data-t="${t}" data-id="${c.id}">${ico(H.i)}<span><b>${H.n}</b><small>${H.d}</small><i>${WHEN[H.w]}</i></span></button>`}).join(''):'<p class="none">ما عندكم حقارات. جاوبوا سؤال 600 صح وتطلع لكم وحدة.</p>');
+ return '<h4>الحركات الحقيرة</h4>'+(T.hand.length?T.hand.map(c=>{const H=HAQ[c.t],why=canPlay(t,c.t);return `<button class="hq${why?' off':''}" data-act="card" data-t="${t}" data-id="${c.id}">${ico(H.i)}<span><b>${H.n}</b><small>${H.d}</small><i>${WHEN[H.w]}</i></span></button>`}).join(''):'<p class="none">ما عندكم حركات حقيرة. جاوبوا سؤال 600 صح وتطلع لكم وحدة.</p>');
 }
 function aidsHTML(t){
  const T=S.teams[t];
@@ -931,8 +947,8 @@ function drawTime(){
 function renderLoad(){
  const t=Math.min(S.lt||0,nT()-1),T=S.teams[t],ph=T.ph||[],pa=T.pa||[],last=t===nT()-1;
  $('#ldBox').className='ld t'+t;
- $('#lTitle').innerHTML=`دور <span class="pill">${esc(T.name)}</span> يختار`;
- $('#lSub').textContent=`كل فريق يختار 3 حقارات و3 فزعات قبل ما تختارون الفئات. الفريق ${t+1} من ${nT()}.`;
+ $('#lTitle').textContent='يلا، كل فريق يختار شلون يكون حقير أكثر';
+ $('#lSub').innerHTML=`دور <span class="pill">${esc(T.name)}</span> يختار 3 حركات حقيرة و3 فزعات. الفريق ${t+1} من ${nT()}.`;
  const cnt=(el,n)=>{el.textContent=`${n} من ${PICKN}`;el.classList.toggle('ok',n===PICKN)};cnt($('#lhN'),ph.length);cnt($('#laN'),pa.length);
  const card=(k,X,on,full,act,tag,cls)=>`<button class="lc${cls}${on?' on':''}${full?' full':''}" data-act="${act}" data-k="${k}" aria-pressed="${on}">${ico(X.i)}<span><b>${X.n}</b><small>${X.d}</small><i>${tag}</i></span>${on?`<span class="okm">${ico('check')}</span>`:''}</button>`;
  $('#lHaq').innerHTML=Object.keys(HAQ).map(k=>card(k,HAQ[k],ph.includes(k),!ph.includes(k)&&ph.length>=PICKN,'lh',WHEN[HAQ[k].w],'')).join('');
@@ -955,7 +971,7 @@ function endInfo(){
 }
 function renderEnd(){
  const E=endInfo();
- $('#endBody').innerHTML=`<svg class="endimp" viewBox="0 0 200 220" aria-hidden="true"><use href="#imp"/></svg><h2>${esc(E.title)}</h2><ol class="rank">${E.o.map((i,r)=>`<li class="t${i}"><span class="rk disp">${r+1}</span><span class="pill">${esc(nm(i))}</span><b class="disp">${S.teams[i].score}</b><small>حقارات ملعوبة: ${S.teams[i].played}</small></li>`).join('')}</ol><p class="award">لقب «أحقر فريق»: <b>${esc(E.haq)}</b></p><div class="btns"><button class="big gold" data-act="again">لعبة جديدة بنفس الفرق</button><button class="big ghost" data-act="tosetup">الإعدادات</button></div>`;
+ $('#endBody').innerHTML=`<svg class="endimp" viewBox="0 0 200 220" aria-hidden="true"><use href="#imp"/></svg><h2>${esc(E.title)}</h2><ol class="rank">${E.o.map((i,r)=>`<li class="t${i}"><span class="rk disp">${r+1}</span><span class="pill">${esc(nm(i))}</span><b class="disp">${S.teams[i].score}</b><small>حركات حقيرة ملعوبة: ${S.teams[i].played}</small></li>`).join('')}</ol><p class="award">لقب «أحقر فريق»: <b>${esc(E.haq)}</b></p><div class="btns"><button class="big gold" data-act="again">لعبة جديدة بنفس الفرق</button><button class="big ghost" data-act="tosetup">الإعدادات</button></div>`;
 }
 function renderTop(){
  $('#undo').disabled=!hist.length;
@@ -1001,7 +1017,7 @@ function step(){
 }
 function menu(){
  const g=S.screen==='board'||S.screen==='q';
- openModal(`<h3 class="mt">القائمة</h3><div class="mlist"><button class="btn" data-act="pair">${ico('remote')}تحكم من جوال الحكم</button><button class="btn" data-act="test">جرّب الصوت</button><button class="btn" data-act="bank">بنك الأسئلة</button><button class="btn" data-act="m-rules">القوانين والحقارات</button>${g?'<button class="btn" data-act="m-score">تعديل النقاط</button><button class="btn" data-act="m-end">إنهاء اللعبة وعرض النتيجة</button>':''}${S.screen!=='setup'?'<button class="btn" data-act="m-new">لعبة جديدة</button>':''}<button class="btn w" data-act="m-close">إغلاق</button></div>`,true,false,'menu');
+ openModal(`<h3 class="mt">القائمة</h3><div class="mlist"><button class="btn" data-act="pair">${ico('remote')}تحكم من جوال الحكم</button><button class="btn" data-act="test">جرّب الصوت</button><button class="btn" data-act="bank">بنك الأسئلة</button><button class="btn" data-act="m-rules">القوانين والحركات</button>${g?'<button class="btn" data-act="m-score">تعديل النقاط</button><button class="btn" data-act="m-end">إنهاء اللعبة وعرض النتيجة</button>':''}${S.screen!=='setup'?'<button class="btn" data-act="m-new">لعبة جديدة</button>':''}<button class="btn w" data-act="m-close">إغلاق</button></div>`,true,false,'menu');
 }
 function scoreModal(){
  openModal(`<h3 class="mt">تعديل النقاط</h3><div class="mform">${S.teams.map((T,i)=>`<label for="se${i}">${esc(T.name)}<input id="se${i}" type="number" inputmode="numeric" step="100" value="${T.score}"></label>`).join('')}</div><div class="mbtn"><button class="big" data-act="m-scoresave">حفظ</button><button class="big ghost" data-act="m-close">إلغاء</button></div>`,true,false,'score');
@@ -1221,12 +1237,12 @@ function rPerHTML(n){const mx=perMax(n);return Array.from({length:mx-1},(_,i)=>i
 function rMain(){
  const sc=S.screen;
  if(sc==='setup'){
-  return `<div class="rc2"><h3>إعداد اللعبة</h3><label class="fl" for="rn">عدد الفرق<select id="rn" data-keep>${[2,3,4,5,6].map(v=>`<option value="${v}">${v===2?'فريقين':v+' فرق'}</option>`).join('')}</select></label><div class="names" id="rnames">${rNamesHTML(2)}</div><label class="fl" for="rper">الفئات لكل فريق<select id="rper" data-keep>${rPerHTML(2)}</select></label><div class="row2"><label class="fl" for="rtm">وقت الإجابة<select id="rtm" data-keep>${[30,45,60,90].map(v=>`<option value="${v}"${v===60?' selected':''}>${v} ثانية</option>`).join('')}</select></label><label class="fl" for="rtc">وقت الفرصة<select id="rtc" data-keep>${[15,20,30].map(v=>`<option value="${v}"${v===20?' selected':''}>${v} ثانية</option>`).join('')}</select></label></div><div class="btns"><button class="big gold" data-r="setup">اختاروا الحقارات</button><button class="big" data-r="setupq">بدء سريع</button></div></div>`;
+  return `<div class="rc2"><h3>إعداد اللعبة</h3><label class="fl" for="rn">عدد الفرق<select id="rn" data-keep>${[2,3,4,5,6].map(v=>`<option value="${v}">${v===2?'فريقين':v+' فرق'}</option>`).join('')}</select></label><div class="names" id="rnames">${rNamesHTML(2)}</div><label class="fl" for="rper">الفئات لكل فريق<select id="rper" data-keep>${rPerHTML(2)}</select></label><div class="row2"><label class="fl" for="rtm">وقت الإجابة<select id="rtm" data-keep>${[30,45,60,90].map(v=>`<option value="${v}"${v===60?' selected':''}>${v} ثانية</option>`).join('')}</select></label><label class="fl" for="rtc">وقت الفرصة<select id="rtc" data-keep>${[15,20,30].map(v=>`<option value="${v}"${v===20?' selected':''}>${v} ثانية</option>`).join('')}</select></label></div><div class="btns"><button class="big gold" data-r="setup">اختاروا حركاتكم الحقيرة</button><button class="big" data-r="setupq">بدء سريع</button></div></div>`;
  }
  if(sc==='load'){
   const t=Math.min(S.lt||0,nT()-1),T=S.teams[t],ph=T.ph||[],pa=T.pa||[],last=t===nT()-1;
   const it=(k,X,on,full,r)=>`<button class="${on?'on':''}${full?' full':''}" data-r="${r}" data-k="${k}" aria-pressed="${on}">${ico(X.i)}<span><b>${X.n}</b><small>${X.d}</small></span></button>`;
-  return `<div class="rc2 rq t${t}"><h3>دور <span class="pill">${esc(T.name)}</span> يختار</h3><p class="rlog">3 حقارات و3 فزعات · الفريق ${t+1} من ${nT()}</p><p class="rph">الحقارات<span>${ph.length} من ${PICKN}</span></p><div class="rpick">${Object.keys(HAQ).map(k=>it(k,HAQ[k],ph.includes(k),!ph.includes(k)&&ph.length>=PICKN,'lh')).join('')}</div><p class="rph">الفزعات<span>${pa.length} من ${PICKN}</span></p><div class="rpick ra2">${Object.keys(AIDS).map(k=>it(k,AIDS[k],pa.includes(k),!pa.includes(k)&&pa.length>=PICKN,'la')).join('')}</div><div class="btns"><button class="big gold" data-r="lnext"${lReady(T)?'':' disabled'}>${last?(S.quick?'تم، يلا نبدأ':'تم، اختاروا الفئات'):'تم، الفريق اللي بعده'}</button><button class="big ghost" data-r="lrand">كمّل اختيارهم عشوائي</button><button class="big ghost" data-r="lall">كمّل الباقي عشوائي</button>${t?'<button class="big ghost" data-r="lprev">الفريق اللي قبل</button>':''}</div></div>`;
+  return `<div class="rc2 rq t${t}"><h3>دور <span class="pill">${esc(T.name)}</span></h3><p class="rlog">يلا، يختارون شلون يكونون حقيرين أكثر: 3 حركات حقيرة و3 فزعات · الفريق ${t+1} من ${nT()}</p><p class="rph">الحركات الحقيرة<span>${ph.length} من ${PICKN}</span></p><div class="rpick">${Object.keys(HAQ).map(k=>it(k,HAQ[k],ph.includes(k),!ph.includes(k)&&ph.length>=PICKN,'lh')).join('')}</div><p class="rph">الفزعات<span>${pa.length} من ${PICKN}</span></p><div class="rpick ra2">${Object.keys(AIDS).map(k=>it(k,AIDS[k],pa.includes(k),!pa.includes(k)&&pa.length>=PICKN,'la')).join('')}</div><div class="btns"><button class="big gold" data-r="lnext"${lReady(T)?'':' disabled'}>${last?(S.quick?'تم، يلا نبدأ':'تم، اختاروا الفئات'):'تم، الفريق اللي بعده'}</button><button class="big ghost" data-r="lrand">كمّل اختيارهم عشوائي</button><button class="big ghost" data-r="lall">كمّل الباقي عشوائي</button>${t?'<button class="big ghost" data-r="lprev">الفريق اللي قبل</button>':''}</div></div>`;
  }
  if(sc==='draft'){
   const tot=S.n*S.per,n=S.cats.length,done=n>=tot,dr=n%S.n;
@@ -1248,7 +1264,7 @@ function rMain(){
 }
 function rTeams(){
  if(S.screen!=='board'&&S.screen!=='q')return '';
- return S.teams.map((T,t)=>`<div class="rteam t${t}"><div class="th"><span class="pill">${esc(T.name)}</span><b class="disp">${T.score}</b></div>${teamStat(t)?`<p class="rlog">${teamStat(t)}</p>`:''}<div class="rchips">${T.hand.map(c=>{const H=HAQ[c.t],why=canPlay(t,c.t);return `<button class="rchip${why?' off':''}" data-r="card" data-t="${t}" data-id="${c.id}" data-k="${c.t}">${ico(H.i)}${H.n}</button>`}).join('')||'<span class="rlog">ما عندهم حقارات</span>'}</div><div class="rchips">${Object.keys(AIDS).map(a=>{const n=T.aids[a],why=canAid(t,a);return n?`<button class="rchip ra${why?' off':''}" data-r="aid" data-t="${t}" data-a="${a}">${ico(AIDS[a].i)}${AIDS[a].n}${n>1?' ×'+n:''}</button>`:''}).join('')}</div></div>`).join('');
+ return S.teams.map((T,t)=>`<div class="rteam t${t}"><div class="th"><span class="pill">${esc(T.name)}</span><b class="disp">${T.score}</b></div>${teamStat(t)?`<p class="rlog">${teamStat(t)}</p>`:''}<div class="rchips">${T.hand.map(c=>{const H=HAQ[c.t],why=canPlay(t,c.t);return `<button class="rchip${why?' off':''}" data-r="card" data-t="${t}" data-id="${c.id}" data-k="${c.t}">${ico(H.i)}${H.n}</button>`}).join('')||'<span class="rlog">ما عندهم حركات حقيرة</span>'}</div><div class="rchips">${Object.keys(AIDS).map(a=>{const n=T.aids[a],why=canAid(t,a);return n?`<button class="rchip ra${why?' off':''}" data-r="aid" data-t="${t}" data-a="${a}">${ico(AIDS[a].i)}${AIDS[a].n}${n>1?' ×'+n:''}</button>`:''}).join('')}</div></div>`).join('');
 }
 function renderRemote(){
  if(ROLE!=='remote')return;
@@ -1290,7 +1306,7 @@ document.addEventListener('click',e=>{
   case 'react':rSend({act:'react',c:d.c});break;
   case 'win':rSend({act:'win',w:+d.w});break;
   case 'pick':rSend({act:'pick',c:d.c});break;
-  case 'lh':case 'la':{const T=S.teams[S.lt]||{},arr=(a==='lh'?T.ph:T.pa)||[];if(!arr.includes(d.k)&&arr.length>=PICKN){toast(a==='lh'?'3 حقارات بس. شيل وحدة أول':'3 فزعات بس. شيل وحدة أول');break}rSend({act:a,k:d.k});break}
+  case 'lh':case 'la':{const T=S.teams[S.lt]||{},arr=(a==='lh'?T.ph:T.pa)||[];if(!arr.includes(d.k)&&arr.length>=PICKN){toast(a==='lh'?'3 حركات بس. شيل وحدة أول':'3 فزعات بس. شيل وحدة أول');break}rSend({act:a,k:d.k});break}
   case 'lrand':case 'lall':case 'lnext':case 'lprev':rSend({act:a});break;
   case 'pause':case 'chance':case 'reveal':case 'cancelq':case 'dundo':case 'drand':case 'dgo':case 'undo':case 'again':case 'tosetup':case 'snd':rSend({act:a});break;
   case 'setup':case 'setupq':rSend({act:'setup',quick:a==='setupq',cfg:rForm()});break;
